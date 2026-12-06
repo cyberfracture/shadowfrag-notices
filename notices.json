@@ -3,10 +3,10 @@
   "notices": [
     {
       "id": "sample-welcome-20261028",
-      "date": "2026-10-28",
-      "title": "Help shape SHADOWFRAG!",
-      "summary": "Your input is paramount in deciding the direction of gameplay...",
-      "body": "Thank you for helping the development of SHADOWFRAG. This game is in rapid development and your feedback will shape the outcome.\n\nPlease share any inconsistencies or issues you find\n\nYour thoughts on feature additions or changes that would improve the final product are welcome.",
+      "date": "2026-12-06",
+      "title": "BUG HUNT!",
+      "summary": "Put your xhair on the problem, open dev console with ~ and type /bug",
+      "body": "See something stupid? Look at it and /bug\n\nBad texture? /bug\n\nBad fps? /bug\n\nStupid design? /bug\n\nHave some useful suggestions you think I want to hear? Use /bug or tell me directly.",
       "sample": false
     }
   ],
