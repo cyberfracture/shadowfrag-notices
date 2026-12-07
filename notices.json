@@ -6,7 +6,7 @@
       "date": "2026-12-06",
       "title": "BUG HUNT!",
       "summary": "Put your xhair on the problem, open dev console with ~ and type /bug",
-      "body": "See something stupid? Look at it and /bug\n\nBad texture? /bug\n\nBad fps? /bug\n\nStupid design? /bug\n\nHave some useful suggestions you think I want to hear? Use /bug or tell me directly.",
+      "body": "See something stupid? Look at it and /bug\n\nBad texture? /bug\n\nBad interface? /bug\n\nSuggestion? /bug\n\nMade an incorrect report? Correct the record with a followup /bug ",
       "sample": false
     }
   ],
