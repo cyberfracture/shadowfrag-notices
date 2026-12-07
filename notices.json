@@ -2,8 +2,16 @@
   "schema_version": 1,
   "notices": [
     {
-      "id": "sample-welcome-20261028",
+      "id": "notice-7a5e2e1debc04b4685bc8eecefbddb8d",
       "date": "2026-12-06",
+      "title": "BETA 1",
+      "summary": "Explorer, frontiersman, hero. Apt descriptions of the gamers that beta test video games...",
+      "body": "And YOU are such a gamer. Thank you, hero of the shadow realm. \n\nYou are the first to behold the world of SHADOWFRAG. What do you think?",
+      "sample": false
+    },
+    {
+      "id": "sample-welcome-20261028",
+      "date": "2026-12-07",
       "title": "BUG HUNT!",
       "summary": "Put your xhair on the problem, open dev console with ~ and type /bug",
       "body": "See something stupid? Look at it and /bug\n\nBad texture? /bug\n\nBad interface? /bug\n\nSuggestion? /bug\n\nMade an incorrect report? Correct the record with a followup /bug ",
